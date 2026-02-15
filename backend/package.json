@@ -1,0 +1,43 @@
+{
+  "name": "express-backend",
+  "version": "1.0.0",
+  "description": "Express Backend API for Quasar Full-Stack",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon --watch src --ext ts,json --exec ts-node src/server.ts",
+    "build": "tsc",
+    "start": "node dist/server.js",
+    "prisma:generate": "prisma generate",
+    "prisma:migrate": "prisma migrate dev"
+  },
+  "keywords": [
+    "express",
+    "api",
+    "docker",
+    "fullstack"
+  ],
+  "author": "Your Name",
+  "license": "MIT",
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "cors": "^2.8.6",
+    "debug": "^4.4.3",
+    "dotenv": "^16.6.1",
+    "express": "^4.22.1",
+    "helmet": "^7.0.0",
+    "morgan": "^1.10.0",
+    "prisma": "^5.22.0",
+    "winston": "^3.10.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.17",
+    "@types/express": "^4.17.21",
+    "@types/morgan": "^1.9.9",
+    "@types/node": "^20.11.30",
+    "eslint": "^8.50.0",
+    "nodemon": "^3.0.1",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.4.0"
+  },
+  "type": "commonjs"
+}
